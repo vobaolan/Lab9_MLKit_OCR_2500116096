@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">VLSC Smart OCR Scanner</string>
+    <string name="btn_pause">Tạm dừng quét</string>
+    <string name="btn_resume">Tiếp tục quét</string>
+    <string name="btn_single_scan">Quét 1 lần</string>
+    <string name="btn_copy">Sao chép văn bản</string>
+    <string name="ocr_placeholder">Đưa văn bản vào khung camera…</string>
+    <string name="nothing_to_copy">Chưa có văn bản để sao chép</string>
+    <string name="copied">Đã sao chép văn bản</string>
+    <string name="camera_permission_required">Ứng dụng cần quyền camera để quét chữ</string>
+    <string name="camera_error">Không thể khởi động camera</string>
+    <string name="error_ocr">Lỗi nhận diện văn bản</string>
 </resources>
